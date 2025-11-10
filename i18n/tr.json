@@ -1,0 +1,146 @@
+{
+  "app_title": "ApneaTrainer",
+  "login": "Giriş",
+  "register": "Kayıt Ol",
+  "email": "E-posta",
+  "password": "Şifre",
+  "forgot_password": "Şifremi Unuttum",
+  "home_title": "Hoş geldin",
+  "start_training": "Antrenmana Başla",
+  "mini_test": "Mini Seviye Testi",
+  "ai_suggestion": "AI Coach Önerisi",
+  "training": "Antrenman",
+  "beginner": "Başlangıç",
+  "intermediate": "Orta",
+  "advanced": "İleri",
+  "custom_plan": "Kişisel Plan",
+  "profile": "Profil",
+  "learn": "Öğren",
+  "settings": "Ayarlar",
+  "ai_coach": "AI Koç",
+  "theme": "Tema",
+  "language": "Dil",
+  "notifications": "Bildirimler",
+  "light": "Açık",
+  "dark": "Koyu",
+  "turkish": "Türkçe",
+  "english": "İngilizce",
+  "logout": "Çıkış",
+  "today_quote": "Bugünün sözü",
+  "get_new_quote": "Yeni söz üret",
+  "apply_to_training": "Training'e aktar",
+
+  "continue_with_google": "Google ile Devam Et (Şablon)",
+  "notif_daily_title": "ApneaTrainer",
+  "notif_daily_body": "Bugün antrenmanını unutma!",
+
+  "save": "Kaydet",
+  "display_name": "Görünen Ad",
+  "your_name_placeholder": "Adınız",
+  "last_sessions_sec": "Son Seanslar (sn)",
+
+  "hold_seconds": "Tutuş (sn)",
+  "start_btn": "Başlat",
+  "stop": "Durdur",
+  "round_fmt": "Tur {{x}}/{{y}}",
+
+  "steps": {
+    "prepare": "Hazırlan",
+    "inhale": "Derin nefes",
+    "hold": "Tut",
+    "rest": "Dinlen"
+  },
+
+  "onboarding": {
+    "focus": "Odaklan",
+    "breathe": "Nefes Al",
+    "goal": "Hedef Koy",
+    "start": "Başla"
+  },
+
+  "google_signin_note": "Google ile giriş opsiyoneldir ve ekstra kurulum ister.",
+
+  "commonCopied": "Kopyalandı",
+  "commonCopiedBody": "Metin panoya kopyalandı.",
+  "commonErrorTitle": "Hata",
+  "commonShareFailed": "Paylaşım başarısız.",
+  "commonCopyFailed": "Metin kopyalanamadı.",
+  "clipboardMissingTitle": "Clipboard eklentisi yok",
+  "clipboardMissingBody": "Kopyalama için: expo install expo-clipboard",
+
+  "auth": {
+    "login_title": "Giriş",
+    "register_title": "Kayıt",
+    "reset_sent": "E-posta gönderildi",
+    "unexpected_error": "Beklenmeyen hata oluştu"
+  },
+
+  "learnScreen": {
+    "title": "Öğren (Learn)",
+    "searchPlaceholder": "Ara: CO₂, O₂, eşitleme, güvenlik...",
+    "actions": { "copy": "Kopyala", "share": "Paylaş" },
+    "disclaimer": "Bu metinler bilgilendirme amaçlıdır ve tıbbi tavsiye değildir. Serbest dalış ve apnea çalışmaları daima bir eş (buddy) ile ve yerel güvenlik kurallarına uygun yapılmalıdır.",
+    "sections": {
+      "intro": {
+        "kicker": "Özet",
+        "title": "CO₂ & O₂ Tablolarına Giriş",
+        "body": "CO₂ tabloları dinlenmeyi kısaltarak hiperkapni toleransını, O₂ tabloları tutuşu uzatarak hipoksi toleransını geliştirir. İkisinin dengeli kullanımı oksijen ekonomisini ve zihinsel sakinliği artırır. Aşağıdaki bölümlerde örnek tablolar, ısınma, toparlanma ve güvenlik detaylarını bulacaksın."
+      },
+      "co2": {
+        "kicker": "CO₂ → Dinlenme kısalır, tutuş sabit",
+        "title": "CO₂ Tabloları (Tolerans Geliştirme)",
+        "body": "CO₂ TABLOLARI (CO₂ TOLERANS GELİŞTİRME)\n\nAmaç:\n• Nefes tutma sırasında artan CO₂ baskısını tolere edebilmek ve “nefes alma dürtüsü”ne zihinsel-somatik uyum sağlamak.\n• CO₂ toleransı yükseldikçe istemsiz diyafram kasılmalarına (contraction) dayanım artar, panik azalır.\n\nNasıl Çalışır?\n• Her tekrarda TUTUŞ süresi genelde SABİT kalır; dinlenme aralıkları kademeli kısalır.\n• Kısalan dinlenme sayesinde vücut turdan tura daha yüksek CO₂ ile başlar → tolerans eğitimi.\n\nÖrnek CO₂ Tablosu (statik apne, kara):\n• 8 tur, her tur 1:30 tut → dinlenmeler: 2:00 → 1:45 → 1:30 → 1:15 → 1:00 → 0:45 → 0:30 → 0:30\n• Yeni başlayan için tutuş 45–60 sn; orta/ileri için 90–120 sn örnek aralık.\n• Turlar arasında sakin burundan nefes, diyafram odaklı ventilasyon.\n\nUygulama İpuçları:\n• Isınma: 5–7 dk diyafram nefesi + 2–3 hafif “ısınma tutuşu” (30–45 sn).\n• Her turun sonunda 10–15 sn Recovery Breathing.\n• Haftada 2–3 gün; aynı gün iki CO₂ tablosu arasında 6–8 saat bırak.\n\nGüvenlik:\n• ASLA tek başına çalışmayın; karada dahi hiperventilasyon sonrası bayılma riski vardır.\n• Baş dönmesi, iğnelenme, bulanık görme → çalışmayı kesin, dinlenin.\n\nZıpkın Avına Uyarlama:\n• CO₂ toleransı yüksek avcılar dipte daha sakin kalır; yine de efor CO₂’yi hızla yükseltir.\n• İniş-çıkış temposu ve yüzey aralığını planlayın."
+      },
+      "o2": {
+        "kicker": "O₂ → Tutuş artar, dinlenme sabit",
+        "title": "O₂ Tabloları (Hipoksi Toleransı)",
+        "body": "O₂ TABLOLARI (HİPOKSİ TOLERANSI / OKSİJEN EKONOMİSİ)\n\nAmaç:\n• Düşük O₂ (hipoksi) koşullarında güvenli sınırlar içinde toleransı ve verimliliği geliştirmek.\n• Oksijen ekonomisini iyileştirerek aynı çabayla daha uzun tutuş.\n\nNasıl Çalışır?\n• Dinlenme araları SABİT; her turda TUTUŞ kademeli ARTAR.\n• Artan tutuş süreleri düşük O₂’ye kademeli maruziyet sağlar.\n\nÖrnek O₂ Tablosu (statik apne, kara):\n• 8 tur, dinlenme her tur 1:30 sabit.\n• Tutuş: 1:00 → 1:15 → 1:30 → 1:45 → 2:00 → 2:15 → 2:30 → 2:45 (seviyeye göre ayarlanır).\n\nUygulama İpuçları:\n• Isınma: 4–6 dk diyafram nefesi + 2 hafif tutuş (30–45 sn).\n• Her turun sonunda 10–20 sn recovery nefesi.\n• O₂ tabloları sinir sistemi için daha yıpratıcıdır → haftada 1–2 gün yeterli.\n\nGüvenlik:\n• Tünelleşme, kulak çınlaması, titreme, koordinasyon bozulması hipoksi uyarılarıdır → hemen bırakın.\n• Su çalışması tek başına asla yapılmaz; spotter ve protokol şart.\n\nZıpkın Avına Uyarlama:\n• Dipte kalış süresini artırır; akıntı/soğuk/efor hipoksiyi hızlandırır.\n• Çıkışta yüzeyde en az 1:30–2:00 toparlanma verin (Surface Interval)."
+      },
+      "diaphragm": {
+        "kicker": "Regülasyon • Isınma • Recovery",
+        "title": "Diyafram Nefesi & Sinir Sistemi",
+        "body": "DİYAFRAM NEFESİ, NERVOUS SYSTEM & ISINMA\n\nDiyafram Nefesi:\n• Alışta karın nazikçe genişler (diyafram aşağı iner), göğüs en son dolar.\n• Verişte pasif, uzun ve yumuşak — parasempatik sistemi destekler.\n\nPratik Öneriler:\n• 4-2-6 (al–bekle–ver): 4 sn al, 2 sn bekle, 6 sn ver (5–8 dk).\n• Box breathing 4-4-4-4: al-bekle-ver-bekle (kaygıyı regüle eder).\n\nIsınma Rutininde:\n• 5–7 dk diyafram nefesi → 2–3 hafif tutuş → tablo.\n• Boyun/omuz gevşetme, göğüs kafesi mobilizasyonu.\n\nPranayama’dan Uyarlamalar:\n• Nadi Shodhana: sinir sistemini dengeler (3–4 dk).\n• Ujjayi: odak ve ritim; aşırıya kaçmadan.\n\nRecovery Breathing:\n• Tutuş sonrası 3–5 çevrim: KISA aktif al (burundan), UZUN pasif ver (büzülmüş dudak).\n\nZıpkın Avı İçin:\n• Dalış öncesi ritmik, sakin nefes; agresif ventilasyon yasak.\n• Yüzey aralığında recovery + zihinsel sakinlik."
+      },
+      "apnea": {
+        "kicker": "Teknik ekonomi • Bradikardi • Frenzel",
+        "title": "Statik vs Dinamik Apne • Dalgıç Refleksi • Eşitleme",
+        "body": "STATİK vs DİNAMİK APNE, DALGIÇ REFLEKSİ, EŞİTLEME\n\nStatik Apne:\n• Hareketsiz nefes tutma; O₂ tüketimi düşük, CO₂ baskısı belirgin. Zihinsel sakinlik kritik.\n\nDinamik Apne:\n• Suda ilerleyerek tutuş; kas çalışması O₂ tüketimini artırır. Teknik ekonomi ve hız kontrolü şart.\n\nMemeli Dalış Refleksi:\n• Soğuk su yüz teması/çökme ile tetiklenir: bradikardi, periferik vazokonstriksiyon, dalak kontraksiyonu.\n• Antrenmanla güçlenir → oksijen ekonomisi artar.\n\nEşitleme (Temel):\n• Frenzel tekniği temel. İnişte ritmik, zorlamadan; ağrıda inişi durdur.\n• Maskeye hava ver; sıkışmayı önle."
+      },
+      "hyperventilation": {
+        "kicker": "SWB riskini azalt",
+        "title": "Hiperventilasyon ve Güvenlik Protokolleri",
+        "body": "HİPERVENTİLASYON VE GÜVENLİK PROTOKOLLERİ\n\nNeden Tehlikeli?\n• CO₂’yi aşırı düşürür → “nefes alma dürtüsü” gecikir → hipoksi belirtileri hissedilmeden bayılma (SWB) riski.\n\nGüvenli Nefeslenme:\n• Çalışma öncesi 3–6 dk yavaş, ritmik diyafram nefesi.\n• Tur sonlarında recovery nefesi.\n\nTemel Kurallar:\n• Asla tek başına su çalışması yapma; buddy sistemi, yüzeyde göz teması.\n• Baş dönmesi/karıncalanma/bulanık görmede derhal bırak.\n• Aç/kafein/dehidrasyondan kaçın; hipotermi risktir.\n\nPlanlama:\n• Haftada 2–4 oturum; CO₂ ve O₂ günlerini ayır.\n• 4–6 haftada 1 deload.\n• İlerleme: tutuşu %5–10 arttır ya da dinlenmeyi %10 azalt (tek değişken kuralı)."
+      },
+      "surface": {
+        "kicker": "1:30–2:00 kuralı • Recovery",
+        "title": "Yüzey Aralığı (Surface Interval) ve Çıkış Protokolü",
+        "body": "YÜZEY ARALIĞI & ÇIKIŞ PROTOKOLÜ\n\n• Yüzeye çıktıktan sonra genel kural en az 1:30–2:00 toparlanma; derin/yorucu dalışlarda dalış süresinin 2–3 katı.\n• Çıkışta bakış yukarıda, son 10 m’de hız kontrolü; yüzeye varınca 3–5 çevrim recovery nefesi (kısa aktif al, uzun pasif ver).\n• Buddy ile göz teması sürdür; “OK” işareti, konuşabilecek durumdaysan kısa cümlelerle teyit.\n• Yorgunluk, baş dönmesi, tünelleşme hissi varsa bir sonraki dalışı ertele. Hidratasyon ve sıcak kalma oksijen ekonomisini etkiler."
+      },
+      "rescue": {
+        "kicker": "Emniyet zinciri • Buddy şart",
+        "title": "LMC/BO Tanıma ve Temel Kurtarma Adımları",
+        "body": "KURTARMA ÖZETİ (EĞİTİM YERİNE GEÇMEZ)\n\n• LMC (Loss of Motor Control) belirtileri: Dudak/çene titremesi, bakış sabitleyememe, koordinasyon bozulması.\n• BO (Blackout) durumunda: Sporu derhal sonlandır, yüzeye güvenle al, başı su üstünde tut.\n• Maske/şnorkeli çıkar, hava yolunu açık tut (chin lift). “Nefes al” gibi net sözel uyarı, yana üfleme.\n• Spontan solunum yoksa 112, eğitimliysen temel yaşam desteği. Tek başına su çalışması yapma!\n• Havuz/denizde çizgi (line), şamandıra, emniyet planı ve rol paylaşımı yap."
+      },
+      "eq_advanced": {
+        "kicker": "Yumuşak damak • Dil valfi • Basınç yönetimi",
+        "title": "Eşitleme İleri Seviye: Frenzel → Mouthfill",
+        "body": "EŞİTLEME İPUÇLARI\n\n• Frenzel: Dil kökü ve yumuşak damak koordinasyonu; Valsalva yerine ağız boşluğu basıncıyla eşitle.\n• Erken ve ritmik eşitle: İlk metrelerde gecikme maske/kulak için risklidir.\n• Mouthfill (derin): Daha yukarıda ağızda hava “deposu”; derinlik hedefinde eğitmenle öğren.\n• Maskeye hava ver; yüz/maske sıkışması stresi artırır."
+      },
+      "gear": {
+        "kicker": "Palet • Maske • Isı • Yüzdürme",
+        "title": "Ekipman: Ekonomi ve Güvenlik",
+        "body": "EKİPMAN TEMELLERİ\n\n• Palet: Verimli ve düşük kadans; tekmeler geniş değil, ritmik ve ekonomik.\n• Maske/Şnorkel: Düşük hacimli maske eşitlemeyi kolaylaştırır; şnorkelde gereksiz nefes direnci olmasın.\n• Elbise & Isı: Üşüme O₂ ekonomisini bozar; uygun kalınlık ve beden.\n• Ağırlık: Pozitif yüzdürme çıkışta güvenliktir. Aşırı ağırlıktan kaçın.\n• Emniyet: Şamandıra, ip (line), bıçak, whistle; akıntı/görüş/tekne trafiğine dikkat."
+      },
+      "glossary": {
+        "kicker": "Kısa tanımlar",
+        "title": "Terimler Sözlüğü (Hızlı Bakış)",
+        "body": "TERİMLER\n\n• Hiperkapni: Kanda CO₂ artışı; nefes alma dürtüsünü tetikler.\n• Hipoksi: Düşük O₂; tünelleşme, çınlama, koordinasyon bozulması uyarıdır.\n• Recovery Breathing: Kısa aktif al, uzun pasif ver; tutuş sonrası alveolleri açık tutar.\n• Surface Interval: Dalışlar arası yüzey dinlenmesi.\n• LMC / BO: Motor kontrol kaybı / bayılma.\n• Bradikardi: Dalış refleksiyle kalp atım hızının düşmesi."
+      },
+      "plan": {
+        "kicker": "Periodizasyon • Deload",
+        "title": "Örnek Haftalık Akış ve İlerleme Mantığı",
+        "body": "EKSTRA: PROGRAM AKIŞI & ÖRNEKLER\n\nÖnerilen Haftalık Akış:\n• Pzt: CO₂ Tablosu (kara)\n• Çrş: Teknik + Diyafram/Pranayama\n• Per: O₂ Tablosu (kara)\n• Cmt: Dinamik suda teknik (buddy ile)\n\nIsınma/Soğuma:\n• 5–7 dk diyafram nefesi → 2–3 hafif tutuş → tablo.\n• Bitişte 3–5 dk gevşeme + mobilizasyon.\n\nPB Günleri:\n• Sık değil; iyi uyku/beslenme, tam dinlenme, buddy ile.\n• PB sonrası ertesi gün hafif yük.\n\nKendi Planını Oluştur:\n• Adımları isimlendir (Hazırlan / Al / Tut / Ver), süreleri belirle.\n• Uygulama tam tur sonunda TUTUŞ adımlarını %5–10 artıracak şekilde ayarlanabilir.\n• Zorluk artışı bildirimle açıklanır; kapatılabilir.\n\nKontrendikasyon/Dikkat:\n• Kardiyorespiratuar hastalık, senkop, hamilelik vb. durumlarda hekim onayı almadan çalışma.\n• Suda emniyet ekipmanı ve protokoller zorunludur."
+      }
+    }
+  }
+}

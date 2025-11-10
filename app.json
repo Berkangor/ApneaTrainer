@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "ApneaTrainer 2.0",
+    "slug": "apneatrainer20",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "apneatrainer",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "jsEngine": "hermes",
+    "icon": "assets/images/splash.png",
+    "splash": {
+      "image": "assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#03045e"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "assets/images/splash.png",
+        "backgroundColor": "#03045e"
+      }
+    },
+    "plugins": [
+      "expo-notifications",
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "local-dev-demo"
+      }
+    }
+  }
+}

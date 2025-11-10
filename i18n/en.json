@@ -1,0 +1,146 @@
+{
+  "app_title": "ApneaTrainer",
+  "login": "Login",
+  "register": "Register",
+  "email": "Email",
+  "password": "Password",
+  "forgot_password": "Forgot Password",
+  "home_title": "Welcome",
+  "start_training": "Start Training",
+  "mini_test": "Mini Level Test",
+  "ai_suggestion": "AI Coach Suggestion",
+  "training": "Training",
+  "beginner": "Beginner",
+  "intermediate": "Intermediate",
+  "advanced": "Advanced",
+  "custom_plan": "Custom Plan",
+  "profile": "Profile",
+  "learn": "Learn",
+  "settings": "Settings",
+  "ai_coach": "AI Coach",
+  "theme": "Theme",
+  "language": "Language",
+  "notifications": "Notifications",
+  "light": "Light",
+  "dark": "Dark",
+  "turkish": "Turkish",
+  "english": "English",
+  "logout": "Logout",
+  "today_quote": "Today's Quote",
+  "get_new_quote": "New quote",
+  "apply_to_training": "Apply to Training",
+
+  "continue_with_google": "Continue with Google (Template)",
+  "notif_daily_title": "ApneaTrainer",
+  "notif_daily_body": "Don't forget today's training!",
+
+  "save": "Save",
+  "display_name": "Display Name",
+  "your_name_placeholder": "Your name",
+  "last_sessions_sec": "Last Sessions (sec)",
+
+  "hold_seconds": "Hold (sec)",
+  "start_btn": "Start",
+  "stop": "Stop",
+  "round_fmt": "Round {{x}}/{{y}}",
+
+  "steps": {
+    "prepare": "Prepare",
+    "inhale": "Deep Inhale",
+    "hold": "Hold",
+    "rest": "Rest"
+  },
+
+  "onboarding": {
+    "focus": "Focus",
+    "breathe": "Breathe",
+    "goal": "Set Goal",
+    "start": "Start"
+  },
+
+  "google_signin_note": "Google Sign-in is optional and requires extra setup.",
+
+  "commonCopied": "Copied",
+  "commonCopiedBody": "Text copied to clipboard.",
+  "commonErrorTitle": "Error",
+  "commonShareFailed": "Share failed.",
+  "commonCopyFailed": "Copy failed.",
+  "clipboardMissingTitle": "Clipboard plugin missing",
+  "clipboardMissingBody": "To enable copy: expo install expo-clipboard",
+
+  "auth": {
+    "login_title": "Login",
+    "register_title": "Register",
+    "reset_sent": "Email sent",
+    "unexpected_error": "Unexpected error"
+  },
+
+  "learnScreen": {
+    "title": "Learn",
+    "searchPlaceholder": "Search: CO₂, O₂, equalization, safety...",
+    "actions": { "copy": "Copy", "share": "Share" },
+    "disclaimer": "This content is for information only and not medical advice. Freediving/apnea practice should always be done with a buddy and in compliance with local safety rules.",
+    "sections": {
+      "intro": {
+        "kicker": "Overview",
+        "title": "Introduction to CO₂ & O₂ Tables",
+        "body": "CO₂ tables shorten rest to build hypercapnia tolerance, while O₂ tables increase hold time to build hypoxia tolerance. Used together, they improve oxygen economy and mental calm. Below you will find sample tables, warm-up, recovery, and safety details."
+      },
+      "co2": {
+        "kicker": "CO₂ → Rest ↓, hold = constant",
+        "title": "CO₂ Tables (Tolerance Building)",
+        "body": "CO₂ TABLES (INCREASING CO₂ TOLERANCE)\n\nGoal:\n• Adapt to rising CO₂ and the urge to breathe during holds.\n• As CO₂ tolerance improves, resilience to involuntary diaphragm contractions increases and panic decreases.\n\nHow it works:\n• Hold time usually stays CONSTANT each round; REST intervals gradually DECREASE.\n• With shorter rests you begin each round with higher CO₂ → tolerance training.\n\nSample CO₂ table (static, dry):\n• 8 rounds, each hold 1:30 → rests: 2:00 → 1:45 → 1:30 → 1:15 → 1:00 → 0:45 → 0:30 → 0:30\n• Beginners: 45–60 s holds; intermediate/advanced: 90–120 s.\n• Between rounds breathe calmly through the nose, diaphragm-focused.\n\nTips:\n• Warm-up: 5–7 min diaphragmatic breathing + 2–3 light warm-up holds (30–45 s).\n• End each round with 10–15 s of recovery breathing.\n• 2–3 sessions/week; leave 6–8 h between two CO₂ tables on the same day.\n\nSafety:\n• NEVER train alone; blackouts can occur even dry after hyperventilation.\n• Dizziness, tingling, blurred vision → stop and rest.\n\nSpearfishing adaptation:\n• Good CO₂ tolerance helps you stay calmer at depth.\n• Effort spikes CO₂ quickly; plan descent/ascent pace and surface interval."
+      },
+      "o2": {
+        "kicker": "O₂ → Hold ↑, rest = constant",
+        "title": "O₂ Tables (Hypoxia Tolerance)",
+        "body": "O₂ TABLES (HYPOXIA TOLERANCE / OXYGEN ECONOMY)\n\nGoal:\n• Safely build tolerance and efficiency under low O₂.\n• Improve oxygen economy to hold longer for the same effort.\n\nHow it works:\n• REST stays CONSTANT; HOLD time gradually INCREASES each round.\n• Longer holds provide graded exposure to lower O₂ (mind safety limits).\n\nSample O₂ table (static, dry):\n• 8 rounds, rest 1:30 fixed each round.\n• Holds: 1:00 → 1:15 → 1:30 → 1:45 → 2:00 → 2:15 → 2:30 → 2:45 (adjust to level).\n\nTips:\n• Warm-up: 4–6 min diaphragmatic breathing + 2 light holds (30–45 s).\n• 10–20 s recovery breathing after each round.\n• O₂ tables are more taxing on the nervous system → 1–2 sessions/week.\n\nSafety:\n• Tunnel vision, ringing, shivering, coordination issues are hypoxia warnings → stop immediately.\n• Never do water sessions alone; spotter and protocol are mandatory.\n\nSpearfishing:\n• Extends bottom time; current/cold/effort accelerate hypoxia.\n• On surfacing keep at least 1:30–2:00 recovery (surface interval)."
+      },
+      "diaphragm": {
+        "kicker": "Regulation • Warm-up • Recovery",
+        "title": "Diaphragmatic Breathing & Nervous System",
+        "body": "DIAPHRAGMATIC BREATHING, NERVOUS SYSTEM & WARM-UP\n\nDiaphragmatic mechanics:\n• Inhale: belly gently expands (diaphragm descends), chest fills last.\n• Exhale: long, soft, mostly passive — supports parasympathetic tone.\n\nPractice:\n• 4-2-6 (inhale–hold–exhale): 4s in, 2s hold, 6s out (5–8 min).\n• Box breathing 4-4-4-4 (in-hold-out-hold) to regulate anxiety.\n\nIn warm-up:\n• 5–7 min diaphragmatic breathing → 2–3 light holds → table.\n• Neck/shoulder release, rib-cage mobility.\n\nFrom Pranayama:\n• Nadi Shodhana (alternate nostril): balances the nervous system (3–4 min).\n• Ujjayi (gentle glottis narrowing): focus and rhythm; avoid overdoing.\n\nRecovery breathing:\n• Post-hold 3–5 cycles: SHORT active inhale (nose), LONG passive exhale (pursed lips).\n\nFor spearfishing:\n• Calm rhythmic breathing pre-dive; aggressive ventilation is prohibited.\n• During surface interval: recovery + mental calm."
+      },
+      "apnea": {
+        "kicker": "Technique economy • Bradycardia • Frenzel",
+        "title": "Static vs Dynamic Apnea • Dive Reflex • Equalization",
+        "body": "STATIC vs DYNAMIC APNEA, DIVE REFLEX, EQUALIZATION\n\nStatic:\n• Motionless holds; low O₂ consumption, strong CO₂ pressure. Mental calm is key.\n\nDynamic:\n• Moving in water; muscular work raises O₂ consumption. Technique economy and speed control are essential.\n\nMammalian dive reflex:\n• Triggered by facial immersion/cold/pressure: bradycardia, peripheral vasoconstriction, spleen contraction.\n• Strengthens with training → better O₂ economy.\n\nEqualization (basics):\n• Frenzel is fundamental. Equalize rhythmically without force; stop descent on pain.\n• Feed a little air to the mask to avoid squeeze."
+      },
+      "hyperventilation": {
+        "kicker": "Reduce SWB risk",
+        "title": "Hyperventilation & Safety Protocols",
+        "body": "HYPERVENTILATION & SAFETY\n\nWhy dangerous?\n• It drives CO₂ too low → delays urge to breathe → raises risk of shallow-water blackout without warning signs.\n\nSafe breathing:\n• 3–6 min slow rhythmic diaphragmatic breathing pre-session.\n• Recovery breathing at the end of each round.\n\nRules:\n• Never do water sessions alone; buddy system and surface eye contact.\n• Stop on dizziness/tingling/blurred vision.\n• Avoid fasting/excess caffeine/dehydration; hypothermia is also a risk.\n\nProgramming:\n• 2–4 sessions/week; separate CO₂ and O₂ days.\n• Deload every 4–6 weeks.\n• Progress by +5–10% hold or −10% rest (one variable at a time)."
+      },
+      "surface": {
+        "kicker": "1:30–2:00 rule • Recovery",
+        "title": "Surface Interval & Surfacing Protocol",
+        "body": "SURFACE INTERVAL & SURFACING\n\n• General rule: at least 1:30–2:00 on the surface; for deep/strenuous dives aim for 2–3× dive time.\n• Look up on ascent, control speed in last 10 m; on the surface do 3–5 cycles of recovery breathing (short active in, long passive out).\n• Maintain eye contact with buddy; give “OK” and, if able, confirm verbally.\n• If fatigued or tunnel vision appears, postpone next dive. Hydration and warmth affect O₂ economy."
+      },
+      "rescue": {
+        "kicker": "Safety chain • Buddy mandatory",
+        "title": "Recognizing LMC/BO & Basic Rescue",
+        "body": "RESCUE SUMMARY (DOES NOT REPLACE TRAINING)\n\n• LMC (Loss of Motor Control): lip/jaw tremor, inability to fix gaze, poor coordination.\n• BO (Blackout): end activity immediately, bring diver safely to surface, keep airway above water.\n• Remove mask/snorkel, keep airway open (chin lift). Use clear verbal cue “Breathe”; a gentle blow across the face may trigger a reflex.\n• No spontaneous breathing → call emergency services, begin BLS if trained. Never water-train alone!\n• In pool/sea: use float/line, have a safety plan and role sharing."
+      },
+      "eq_advanced": {
+        "kicker": "Soft palate • Tongue valve • Pressure",
+        "title": "Equalization Advanced: Frenzel → Mouthfill",
+        "body": "EQUALIZATION TIPS\n\n• Frenzel: coordinate tongue root and soft palate; use oral cavity pressure rather than diaphragm straining (Valsalva).\n• Equalize early and rhythmically; delays in the first meters risk mask/ear squeeze.\n• Mouthfill (deep): make an “air deposit” at shallower depth for deeper parts; learn with an instructor if you aim deep.\n• Don’t forget mask feed; face/mask squeeze adds visual and neural stress."
+      },
+      "gear": {
+        "kicker": "Fins • Mask • Thermal • Buoyancy",
+        "title": "Equipment: Economy & Safety",
+        "body": "EQUIPMENT BASICS\n\n• Fins: efficient, low cadence; kicks not wide—rhythmic and economical.\n• Mask/Snorkel: low-volume mask eases EQ; avoid excess breathing resistance in snorkel.\n• Suit & Warmth: cold reduces O₂ economy; choose proper thickness and fit.\n• Weight: positive buoyancy is safety on ascent. Avoid overweighting; prioritize safety in shallow diving.\n• Safety: float, line, knife, whistle; watch current/visibility/boat traffic."
+      },
+      "glossary": {
+        "kicker": "Short definitions",
+        "title": "Glossary (Quick Look)",
+        "body": "TERMS\n\n• Hypercapnia: elevated CO₂; triggers urge to breathe.\n• Hypoxia: low O₂; tunnel vision, tinnitus, poor coordination are warnings.\n• Recovery Breathing: short active inhale, long passive exhale; keeps alveoli open post-hold.\n• Surface Interval: rest time between dives on the surface.\n• LMC / BO: loss of motor control / blackout.\n• Bradycardia: reduced heart rate due to dive reflex."
+      },
+      "plan": {
+        "kicker": "Periodization • Deload",
+        "title": "Sample Weekly Flow & Progression",
+        "body": "EXTRA: FLOW & EXAMPLES\n\nSuggested week:\n• Mon: CO₂ table (dry)\n• Wed: Technique + Diaphragm/Pranayama\n• Thu: O₂ table (dry)\n• Sat: Dynamic technique in water (with buddy)\n\nWarm-up/Cool-down:\n• 5–7 min diaphragmatic breathing → 2–3 light holds → table.\n• End with 3–5 min relaxation + gentle mobility.\n\nPB days:\n• Rare. Good sleep/nutrition, fully rested, always with buddy.\n• Day after PB: keep load light.\n\nBuild your own plan:\n• Name steps (Prepare / Inhale / Hold / Exhale) and set durations.\n• App can increase HOLD steps by 5–10% after a full round (toggle in settings).\n• Explain difficulty increases via notification; allow user to disable.\n\nContra/Attention:\n• Do not train without medical clearance if you have cardio-respiratory conditions, syncope history, pregnancy, etc.\n• Safety equipment and protocols are mandatory in water."
+      }
+    }
+  }
+}
