@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ApneaTrainer 2.0 (Expo SDK 51+, Hermes)
 
 AI destekli, Firebase senkronize, TR/EN çokdilli nefes tutma antrenörü.
@@ -69,3 +70,6 @@ npx expo start
 - Asset ses dosyaları placeholder’dır. Gerçek mp3’lerle değiştirmeniz önerilir.
 - Tasarım: Raleway 700 (başlık), Roboto 400/500 (gövde); tema renkleri `/theme/colors.js`.
 - Kod kalitesi: `eslint-config-universe`, `prettier` dahildir.
+=======
+# ApneaTrainer
+>>>>>>> origin/main
