@@ -1,7 +1,8 @@
 // screens/Advanced.js
-import React, { useMemo, useState } from 'react';
+import React, { useMemo, useState, useEffect } from 'react';
 import { View, StyleSheet, Text, Switch } from 'react-native';
 import { useTranslation } from 'react-i18next';
+import { useFocusEffect } from '@react-navigation/native';
 import GradientBackground from '../components/GradientBackground';
 import ProgressTimer from '../components/ProgressTimer';
 import { useUser } from '../context/UserContext';
@@ -14,19 +15,31 @@ export default function Advanced({ route }) {
 
   // Varsayılanlar; route ile override edilebilir
   const baseHold = route?.params?.baseHold ?? 100;
-  const autoIncrease = route?.params?.autoIncrease ?? 1.07; // ileri seviyede +%5–8 önerilir
+  const autoIncrease = route?.params?.autoIncrease ?? 1.07; // ileri seviyede +%5–8
   const rounds = route?.params?.rounds ?? 3;
 
   const [voiceOn, setVoiceOn] = useState(true);
   const [ambienceOn, setAmbienceOn] = useState(false);
+
+  // Eğer dosyayı eklediysen şunu aktif et:
+  // const ambienceUri = require('../assets/audio/sea_ambience.mp3');
+  const ambienceUri = null;
 
   const coach = useVoiceCoach({
     enabled: voiceOn,
     ambienceEnabled: ambienceOn,
     lang: i18n.language === 'tr' ? 'tr-TR' : 'en-US',
     volume: 1.0,
-    ambienceUri: null, // istersen assets'e deniz sesi ekleriz
+    ambienceUri,
   });
+
+  // Ekran focus/blur: sadece bu ekranda çalsın
+  useFocusEffect(
+    React.useCallback(() => {
+      coach.setScreenActive(true);
+      return () => coach.setScreenActive(false);
+    }, [coach])
+  );
 
   const stageLabels = useMemo(
     () => ({
@@ -38,8 +51,27 @@ export default function Advanced({ route }) {
     [t]
   );
 
+  // >>> Faz ipuçları (i18n)
+  const helpMap = useMemo(
+    () => ({
+      prepare: t('steps_help.prepare'),
+      inhale: t('steps_help.inhale'),
+      hold: t('steps_help.hold'),
+      rest: t('steps_help.rest'),
+    }),
+    [t]
+  );
+
+  // >>> Ekranda göstermek için ipucu state
+  const [hint, setHint] = useState(helpMap.prepare);
+  useEffect(() => {
+    setHint(helpMap.prepare);
+  }, [helpMap]);
+
   const handlePhaseChange = (phaseKey) => {
-    coach.speakStage(stageLabels[phaseKey]);
+    // Ekrana yaz + sesli koç söylesin (faz adı + kısa ipucu)
+    setHint(helpMap[phaseKey]);
+    coach.speakStage(`${stageLabels[phaseKey]}. ${helpMap[phaseKey]}`);
   };
 
   const handleComplete = (payload) => {
@@ -60,7 +92,10 @@ export default function Advanced({ route }) {
           <Text style={S.rowLabel}>{t('voice_coach') || 'Voice Coach'}</Text>
           <Switch
             value={voiceOn}
-            onValueChange={(v) => { setVoiceOn(v); coach.setEnabled?.(v); }}
+            onValueChange={(v) => {
+              setVoiceOn(v);
+              coach.setEnabled?.(v);
+            }}
           />
         </View>
 
@@ -68,9 +103,15 @@ export default function Advanced({ route }) {
           <Text style={S.rowLabel}>{t('ambience') || 'Ambience'}</Text>
           <Switch
             value={ambienceOn}
-            onValueChange={(v) => { setAmbienceOn(v); coach.setAmbienceEnabled?.(v); }}
+            onValueChange={async (v) => {
+              setAmbienceOn(v);
+              await coach.setAmbienceEnabled?.(v); // anında başlat/durdur
+            }}
           />
         </View>
+
+        {/* >>> Faz ipucu metni */}
+        <Text style={S.helper}>{hint}</Text>
 
         <View style={{ height: s(10) }} />
         <ProgressTimer
@@ -78,7 +119,7 @@ export default function Advanced({ route }) {
           autoIncrease={autoIncrease}
           rounds={rounds}
           t={t}
-          onPhaseChange={handlePhaseChange}  // yeni API
+          onPhaseChange={handlePhaseChange} // yeni API
           onComplete={handleComplete}
         />
       </View>
@@ -109,4 +150,12 @@ const S = StyleSheet.create({
   chipTxt: { color: 'rgba(255,255,255,0.95)', fontSize: ms(12), fontWeight: '700' },
   row: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', paddingVertical: s(8) },
   rowLabel: { color: 'white', fontSize: ms(13), fontWeight: '700' },
+
+  // >>> ipucu stili
+  helper: {
+    color: 'rgba(255,255,255,0.95)',
+    marginTop: s(6),
+    fontSize: ms(13),
+    lineHeight: ms(18),
+  },
 });

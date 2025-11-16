@@ -44,12 +44,13 @@
   "stop": "Durdur",
   "round_fmt": "Tur {{x}}/{{y}}",
 
-  "steps": {
-    "prepare": "Hazırlan",
-    "inhale": "Derin nefes",
-    "hold": "Tut",
-    "rest": "Dinlen"
-  },
+  "steps_help": {
+  "prepare": "Nefes tutmaya hazırlan: rahat ve güvenli bir pozisyon al, omuzlarını gevşet, zihnini sakinleştir.",
+  "inhale": "Diyaframdan derin nefes al; omuzlarını kaldırma. Burnundan al, akışı yumuşak tut.",
+  "hold": "Zihnini sakin tut. İsteğin yükselirse küçük dalga gibi geçmesine izin ver; panik yok.",
+  "rest": "Recovery nefesi: kısa aktif al, uzun pasif ver. Nabzı düşür, vücudu gevşet."
+},
+  
 
   "onboarding": {
     "focus": "Odaklan",

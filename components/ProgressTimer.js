@@ -190,7 +190,7 @@ export default function ProgressTimer({
       </Text>
 
       {/* Sayaç */}
-      <Text style={styles.counter}>{count}s</Text>
+      <Text style={styles.counter}>{count}</Text>
 
       {/* Butonlar */}
       {!finished && (

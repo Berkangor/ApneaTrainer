@@ -1,7 +1,8 @@
 // screens/Intermediate.js
-import React, { useMemo, useState } from 'react';
+import React, { useMemo, useState, useEffect } from 'react';
 import { View, StyleSheet, Text, Switch } from 'react-native';
 import { useTranslation } from 'react-i18next';
+import { useFocusEffect } from '@react-navigation/native';
 import GradientBackground from '../components/GradientBackground';
 import ProgressTimer from '../components/ProgressTimer';
 import { useUser } from '../context/UserContext';
@@ -21,15 +22,27 @@ export default function Intermediate({ route }) {
   const [voiceOn, setVoiceOn] = useState(true);
   const [ambienceOn, setAmbienceOn] = useState(false);
 
+  // Eğer yerel dosya eklediysen burayı require ile doldur:
+  // const ambienceUri = require('../assets/audio/sea_ambience.mp3');
+  const ambienceUri = null;
+
   const coach = useVoiceCoach({
     enabled: voiceOn,
     ambienceEnabled: ambienceOn,
     lang: i18n.language === 'tr' ? 'tr-TR' : 'en-US',
     volume: 1.0,
-    ambienceUri: null, // istersen local bir deniz sesi ekleriz
+    ambienceUri,
   });
 
-  // Sahne metinleri
+  // Ekran odak/blur kontrolü: sadece bu ekranda çalsın
+  useFocusEffect(
+    React.useCallback(() => {
+      coach.setScreenActive(true);
+      return () => coach.setScreenActive(false);
+    }, [coach])
+  );
+
+  // Faz başlıkları (i18n)
   const stageLabels = useMemo(
     () => ({
       prepare: t('steps.prepare'),
@@ -40,8 +53,26 @@ export default function Intermediate({ route }) {
     [t]
   );
 
+  // Faz ipuçları (i18n -> steps_help.*)
+  const helpMap = useMemo(
+    () => ({
+      prepare: t('steps_help.prepare'),
+      inhale: t('steps_help.inhale'),
+      hold: t('steps_help.hold'),
+      rest: t('steps_help.rest'),
+    }),
+    [t]
+  );
+
+  // Ekranda gösterilecek ipucu
+  const [hint, setHint] = useState(helpMap.prepare);
+  useEffect(() => {
+    setHint(helpMap.prepare);
+  }, [helpMap]);
+
   const handlePhaseChange = (phaseKey) => {
-    coach.speakStage(stageLabels[phaseKey]);
+    setHint(helpMap[phaseKey]);
+    coach.speakStage(`${stageLabels[phaseKey]}. ${helpMap[phaseKey]}`);
   };
 
   const handleComplete = (payload) => {
@@ -73,12 +104,15 @@ export default function Intermediate({ route }) {
           <Text style={S.rowLabel}>{t('ambience') || 'Ambience'}</Text>
           <Switch
             value={ambienceOn}
-            onValueChange={(v) => {
+            onValueChange={async (v) => {
               setAmbienceOn(v);
-              coach.setAmbienceEnabled?.(v);
+              await coach.setAmbienceEnabled?.(v); // anında başlat/durdur
             }}
           />
         </View>
+
+        {/* Faz ipucu metni */}
+        <Text style={S.helper}>{hint}</Text>
 
         {/* Timer */}
         <View style={{ height: s(10) }} />
@@ -87,7 +121,7 @@ export default function Intermediate({ route }) {
           autoIncrease={autoIncrease}
           rounds={rounds}
           t={t}
-          onPhaseChange={handlePhaseChange}   // << yeni API
+          onPhaseChange={handlePhaseChange}   // yeni API
           onComplete={handleComplete}
         />
       </View>
@@ -118,4 +152,11 @@ const S = StyleSheet.create({
   chipTxt: { color: 'rgba(255,255,255,0.95)', fontSize: ms(12), fontWeight: '700' },
   row: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', paddingVertical: s(8) },
   rowLabel: { color: 'white', fontSize: ms(13), fontWeight: '700' },
+
+  helper: {
+    color: 'rgba(255,255,255,0.95)',
+    marginTop: s(6),
+    fontSize: ms(13),
+    lineHeight: ms(18),
+  },
 });

@@ -44,12 +44,12 @@
   "stop": "Stop",
   "round_fmt": "Round {{x}}/{{y}}",
 
-  "steps": {
-    "prepare": "Prepare",
-    "inhale": "Deep Inhale",
-    "hold": "Hold",
-    "rest": "Rest"
-  },
+  "steps_help": {
+  "prepare": "Get ready to hold your breath: find a safe, relaxed posture and settle your mind.",
+  "inhale": "Inhale deep from the diaphragm, keep shoulders down. Nose inhale, smooth flow.",
+  "hold": "Stay calm. Let urges come and go like small waves; no panic.",
+  "rest": "Recovery breathing: short active inhale, long passive exhale. Slow the heart, relax."
+},
 
   "onboarding": {
     "focus": "Focus",
